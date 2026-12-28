@@ -11,5 +11,5 @@
       ]
     }
   ],
-  "trailingSlash": "never"
+  "trailingSlash": false
 }
