@@ -1,4 +1,4 @@
-import { evaluateExpression, formatResult } from "./calculator.mjs";
+import { evaluateExpression, formatResult } from "./calculator.js";
 
 const expressionDisplay = document.querySelector("#expression-display");
 const resultDisplay = document.querySelector("#result-display");

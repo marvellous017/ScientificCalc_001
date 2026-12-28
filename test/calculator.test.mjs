@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { evaluateExpression, formatResult } from "../calculator.mjs";
+import { evaluateExpression, formatResult } from "../calculator.js";
 
 test("evaluates arithmetic with conventional precedence and right-associative powers", () => {
   assert.equal(evaluateExpression("2+3*4"), 14);
